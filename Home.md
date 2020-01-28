@@ -16,7 +16,7 @@ At its core, a YASS CWEEN is composed of three different file formats:
 * a collection of [*Asset Databases*](#214-asset-database)
 * a collection of [*Scenes*](#213-scene)
 
-![Static structure](https://git.cg.cs.tu-bs.de/Teamprojekte/YASS/raw/aefc2d812fe447cbf8ff0d3980a28211b0f3ca97/wiki/static_structure.png)
+![Static structure](https://madnessstudio.de/yass/static_structure.png)
 
 ### 2.1.1. Conventions ###
 Each YAML (or JSON) file is required to provide two pieces of meta information to ensure proper loading.
@@ -47,7 +47,7 @@ The file body supports the following descriptors:
 ### 2.1.3. Scene ###
 A *Scene* file fully describes a cohesive environment comprised of different *Scene Nodes* and their properties/attachments. Each scene may also include a number of *Asset Databases* which are merged into its *Private Asset Database*. This database will pass all requests it cannot satisfy to the *Shared Asset Database*. Communication between different *Private Asset Database* is forbidden.
     
-![Static structure](https://git.cg.cs.tu-bs.de/Teamprojekte/YASS/raw/8599d4f1a527babc8d79079d756e1a6f97e97ad6/wiki/Scene.png)
+![Static structure](https://madnessstudio.de/yass/Scene.png)
 
 #### Format ####
 The meta head for a Scene is as follows:
@@ -114,7 +114,7 @@ An `AssetDatabaseLoader` will search for the first registered `AssetLoaderFactor
 
 Lets give a little overview:  
 
-![Loading Structure](https://git.cg.cs.tu-bs.de/Teamprojekte/YASS/raw/a6044e0415aad2348f8a03c6ae6e8f2ad5431d20/wiki/loading_structure.png)
+![Loading Structure](https://madnessstudio.de/yass/loading_structure.png)
 
 The registered factories are accessed via the static atttributes that the factories hold themselves.
 
